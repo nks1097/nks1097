@@ -8,10 +8,11 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ### 🛡️ Servidores MCP para Operações de Segurança, TI & Observabilidade (Destaques)
 
-> **Ecossistema com 10 Servidores MCP Oficiais e mais de 900 ferramentas prontas para Agentes de IA.**
+> **Ecossistema com 11 Servidores MCP Oficiais e mais de 950 ferramentas prontas para Agentes de IA.**
 
 | Servidor MCP | Descrição & Escopo | Ferramentas |
 | :--- | :--- | :---: |
+| [**Microsoft Defender XDR & Sentinel MCP**](https://github.com/nks1097/mcp-microsoft-defender-xdr-sentinel) | Servidor *read-only* para Defender XDR, MDE, Sentinel (KQL), Graph TI e SOC Executive Dashboard. | **36 Tools + 4 Resources + 3 Prompts** |
 | [**Active Directory MCP**](https://github.com/nks1097/microsoft-active-directory-mcp) | Gestão de identidades AD DS, OUs, GPOs, DNS integrado, auditoria e cofre de credenciais Windows DPAPI. | **100 Ferramentas** |
 | [**Suricata MCP Server**](https://github.com/nks1097/suricata-mcp-server) | Análise de tráfego de rede, inspeção de telemetria EVE JSON, regras de detecção e auditoria IDS/IPS / NSM. | **100 Ferramentas** |
 | [**Grafana MCP Server**](https://github.com/nks1097/grafana-mcp-server) | Motor autônomo de criação de dashboards por prompt (9 estágios), consultas PromQL/LogQL/SQL e alertas. | **100 Ferramentas** |
@@ -51,6 +52,8 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 ### 💻 Stack Tecnológica & Ferramentas
 
 #### 🛡️ Cybersecurity, SIEM, SOAR & Identidade
+[![Microsoft Defender XDR](https://img.shields.io/badge/Microsoft_Defender_XDR-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://security.microsoft.com)
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/products/microsoft-sentinel)
 [![Wazuh](https://img.shields.io/badge/Wazuh-002D62?style=for-the-badge&logo=wazuh&logoColor=white)](https://wazuh.com)
 [![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=windows-server&logoColor=white)](https://learn.microsoft.com/windows-server/identity/ad-ds/active-directory-domain-services)
 [![Suricata](https://img.shields.io/badge/Suricata-EF3B24?style=for-the-badge&logoColor=white)](https://suricata.io)
