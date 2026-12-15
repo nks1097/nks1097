@@ -8,10 +8,11 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ### 🛡️ Servidores MCP para Operações de Segurança, TI & Observabilidade (Destaques)
 
-> **Ecossistema com 11 Servidores MCP Oficiais e mais de 950 ferramentas prontas para Agentes de IA.**
+> **Ecossistema com 12 Servidores MCP Oficiais e 990 ferramentas prontas para Agentes de IA.**
 
 | Servidor MCP | Descrição & Escopo | Ferramentas |
 | :--- | :--- | :---: |
+| [**Wireshark Enterprise MCP**](https://github.com/nks1097/mcp-wireshark-enterprise) | Forense local *read-only* de PCAP/PCAPNG via TShark/Dumpcap, buffer circular, threat hunting e relatórios SOC. | **39 Tools + 4 Resources + 5 Prompts** |
 | [**Microsoft Defender XDR & Sentinel MCP**](https://github.com/nks1097/mcp-microsoft-defender-xdr-sentinel) | Servidor *read-only* para Defender XDR, MDE, Sentinel (KQL), Graph TI e SOC Executive Dashboard. | **36 Tools + 4 Resources + 3 Prompts** |
 | [**Active Directory MCP**](https://github.com/nks1097/microsoft-active-directory-mcp) | Gestão de identidades AD DS, OUs, GPOs, DNS integrado, auditoria e cofre de credenciais Windows DPAPI. | **100 Ferramentas** |
 | [**Suricata MCP Server**](https://github.com/nks1097/suricata-mcp-server) | Análise de tráfego de rede, inspeção de telemetria EVE JSON, regras de detecção e auditoria IDS/IPS / NSM. | **100 Ferramentas** |
@@ -57,6 +58,7 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 [![Wazuh](https://img.shields.io/badge/Wazuh-002D62?style=for-the-badge&logo=wazuh&logoColor=white)](https://wazuh.com)
 [![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=windows-server&logoColor=white)](https://learn.microsoft.com/windows-server/identity/ad-ds/active-directory-domain-services)
 [![Suricata](https://img.shields.io/badge/Suricata-EF3B24?style=for-the-badge&logoColor=white)](https://suricata.io)
+[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org)
 [![TheHive](https://img.shields.io/badge/TheHive-F39C12?style=for-the-badge&logo=hive&logoColor=white)](https://thehive-project.org)
 [![MISP](https://img.shields.io/badge/MISP-000000?style=for-the-badge&logoColor=white)](https://www.misp-project.org)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://virustotal.com)
