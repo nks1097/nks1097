@@ -27,13 +27,13 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ---
 
----
-
 ### 🚀 Google Colab, IA Local & Notebooks GPU
 
 | Projeto | Descrição | Acesso Rápido |
 | :--- | :--- | :---: |
 | [**LM Studio + LM Link + Colab GPU**](https://github.com/nks1097/lm-studio-lm-link-colab-gpu) | Execute modelos GGUF do Hugging Face na GPU do Google Colab (`llmster` + `lms` CLI) e conecte-os ao LM Studio Desktop via LM Link. | [![Open In Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/nks1097/lm-studio-lm-link-colab-gpu/blob/main/LM_Studio_LM_Link_Colab_GPU.ipynb) [![Download](https://img.shields.io/badge/Download-.ipynb-2ea44f?style=flat-square)](https://github.com/nks1097/lm-studio-lm-link-colab-gpu/releases/download/v1.0.0/LM_Studio_LM_Link_Colab_GPU.ipynb) |
+
+---
 
 ### 📚 Guias Práticos, Labs & Rulesets para SOC
 
