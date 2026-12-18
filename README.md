@@ -36,6 +36,14 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ---
 
+### 🧠 Modelos LLM Próprios (Hugging Face)
+
+| Modelo LLM | Arquitetura & Especialidade | Acesso Rápido |
+| :--- | :--- | :---: |
+| [**nks1097 Cibersegurança 35B Sem Censura**](https://huggingface.co/nks1097/nks1097_CiberSeguranca_35B_Sem_Censura) | Modelo **GGUF** com arquitetura **MoE 35B (3B ativos / A3B)**, contexto de até **1M tokens**, raciocínio híbrido e suporte multimodal (`mmproj`). Focado em Cibersegurança, Pentest, Red/Blue Team, SOC e Auditoria de Código (`PT/EN/ES`, Apache-2.0). | [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/nks1097/nks1097_CiberSeguranca_35B_Sem_Censura) [![LM Studio](https://img.shields.io/badge/LM_Studio-5956EC?style=flat-square&logoColor=white)](lmstudio://open_from_hf?model=nks1097/nks1097_CiberSeguranca_35B_Sem_Censura) |
+
+---
+
 ### 📚 Guias Práticos, Labs & Rulesets para SOC
 
 #### 🎯 Regras de Detecção & Telemetria
@@ -78,6 +86,7 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 [![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
 [![LM Studio](https://img.shields.io/badge/LM_Studio-6B4FBB?style=for-the-badge&logoColor=white)](https://lmstudio.ai/)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/)
 [![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
@@ -97,6 +106,7 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 [![Email](https://img.shields.io/badge/Email-natanael1097%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:natanael1097@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-nks1097-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nks1097)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-nks1097-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/nks1097)
 
 ---
 *⭐ Sinta-se à vontade para explorar os repositórios, abrir issues ou contribuir!*
