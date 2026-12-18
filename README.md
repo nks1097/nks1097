@@ -27,6 +27,14 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ---
 
+---
+
+### 🚀 Google Colab, IA Local & Notebooks GPU
+
+| Projeto | Descrição | Acesso Rápido |
+| :--- | :--- | :---: |
+| [**LM Studio + LM Link + Colab GPU**](https://github.com/nks1097/lm-studio-lm-link-colab-gpu) | Execute modelos GGUF do Hugging Face na GPU do Google Colab (`llmster` + `lms` CLI) e conecte-os ao LM Studio Desktop via LM Link. | [![Open In Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/nks1097/lm-studio-lm-link-colab-gpu/blob/main/LM_Studio_LM_Link_Colab_GPU.ipynb) [![Download](https://img.shields.io/badge/Download-.ipynb-2ea44f?style=flat-square)](https://github.com/nks1097/lm-studio-lm-link-colab-gpu/releases/download/v1.0.0/LM_Studio_LM_Link_Colab_GPU.ipynb) |
+
 ### 📚 Guias Práticos, Labs & Rulesets para SOC
 
 #### 🎯 Regras de Detecção & Telemetria
@@ -66,6 +74,9 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 #### 🤖 Inteligência Artificial, Protocolos & Automação
 [![Model Context Protocol](https://img.shields.io/badge/MCP-Protocol-10b981?style=for-the-badge&logo=anthropic&logoColor=white)](https://modelcontextprotocol.io)
+[![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![LM Studio](https://img.shields.io/badge/LM_Studio-6B4FBB?style=for-the-badge&logoColor=white)](https://lmstudio.ai/)
 [![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
