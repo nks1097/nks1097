@@ -45,7 +45,10 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ---
 
-### 📚 Guias Práticos, Labs & Rulesets para SOC
+### 📚 Ferramentas CLI, Guias Práticos & Labs para SOC
+
+#### 🔎 Ferramentas CLI de Reconhecimento & OSINT
+- 🛰️ **[nks1097-shodanhunt](https://github.com/nks1097/nks1097-shodanhunt):** Ferramenta CLI em português para reconhecimento passivo de IPs/CIDRs, portas, CPEs, tags e CVEs via Shodan InternetDB & CVEDB (sem API key, com suporte a multi-threading e exportação JSON/CSV).
 
 #### 🎯 Regras de Detecção & Telemetria
 - 🛡️ **[Wazuh Sysmon Enhanced Ruleset v5.0](https://github.com/nks1097/WAZUH_SYSMON_RULES):** Regras avançadas de detecção para Microsoft Sysmon no Wazuh (Ultimate SOC).
@@ -80,6 +83,7 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 [![TheHive](https://img.shields.io/badge/TheHive-F39C12?style=for-the-badge&logo=hive&logoColor=white)](https://thehive-project.org)
 [![MISP](https://img.shields.io/badge/MISP-000000?style=for-the-badge&logoColor=white)](https://www.misp-project.org)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://virustotal.com)
+[![Shodan](https://img.shields.io/badge/Shodan-D72323?style=for-the-badge&logo=shodan&logoColor=white)](https://www.shodan.io)
 [![Microsoft Sysmon](https://img.shields.io/badge/Microsoft_Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/sysinternals/downloads/sysmon)
 
 #### 🤖 Inteligência Artificial, Protocolos & Automação
