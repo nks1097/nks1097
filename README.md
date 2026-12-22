@@ -48,6 +48,7 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 ### 📚 Ferramentas CLI, Guias Práticos & Labs para SOC
 
 #### 🔎 Ferramentas CLI de Reconhecimento & OSINT
+- 🎭 **[NKS1097 - HomoScan](https://github.com/nks1097/nks1097-homoscan):** Motor em português para detecção de ataques homográficos IDN, typosquatting, conjuntos --tops/--tops+ e grau de correlação visual (0% a 100%).
 - 🛰️ **[nks1097-shodanhunt](https://github.com/nks1097/nks1097-shodanhunt):** Ferramenta CLI em português para reconhecimento passivo de IPs/CIDRs, portas, CPEs, tags e CVEs via Shodan InternetDB & CVEDB (sem API key, com suporte a multi-threading e exportação JSON/CSV).
 
 #### 🎯 Regras de Detecção & Telemetria
