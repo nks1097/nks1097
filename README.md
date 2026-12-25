@@ -27,6 +27,14 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ---
 
+### 🔴 Plataforma de Pentest Autônomo & Red Team
+
+| Plataforma | Descrição & Diferenciais | Stack |
+| :--- | :--- | :---: |
+| [**ARTEX DEEP RED**](https://github.com/nks1097/artex-deep-red) | Plataforma *self-hosted* de pentest autônomo orientado por LLMs (**Edição PT-BR / Dark Red**). Possui arquitetura de dois grafos (ativos + exploração), proxy MITM gravador de evidências verificáveis, travas *human-in-the-loop* e sandbox worker com **36 ferramentas** para detecção **High/Critical**. | **Go · Next.js · Docker · AGPL-3.0** |
+
+---
+
 ### 🚀 Google Colab, Kaggle, IA Local & Notebooks GPU
 
 | Projeto | Descrição | Acesso Rápido |
@@ -98,6 +106,7 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 [![LM Studio](https://img.shields.io/badge/LM_Studio-6B4FBB?style=for-the-badge&logoColor=white)](https://lmstudio.ai/)
 [![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/)
 [![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://kernel.org)
