@@ -8,10 +8,11 @@ Desenvolvo ecossistemas de alta performance para modernizar operações de segur
 
 ### 🛡️ Servidores MCP para Operações de Segurança, TI & Observabilidade (Destaques)
 
-> **Ecossistema com 12 Servidores MCP Oficiais e 990 ferramentas prontas para Agentes de IA.**
+> **Ecossistema com 13 Servidores MCP Oficiais e 994 ferramentas prontas para Agentes de IA.**
 
 | Servidor MCP | Descrição & Escopo | Ferramentas |
 | :--- | :--- | :---: |
+| [**Artex MCP**](https://github.com/nks1097/artex-mcp) | Servidor MCP leve focado em economia de tokens integrando IDEs/agentes aos containers Docker do ARTEX (catálogo sob demanda, execução controlada, leitura paginada de logs e API/PostgreSQL). | **4 Ferramentas** |
 | [**Wireshark Enterprise MCP**](https://github.com/nks1097/mcp-wireshark-enterprise) | Forense local *read-only* de PCAP/PCAPNG via TShark/Dumpcap, buffer circular, threat hunting e relatórios SOC. | **39 Tools + 4 Resources + 5 Prompts** |
 | [**Microsoft Defender XDR & Sentinel MCP**](https://github.com/nks1097/mcp-microsoft-defender-xdr-sentinel) | Servidor *read-only* para Defender XDR, MDE, Sentinel (KQL), Graph TI e SOC Executive Dashboard. | **36 Tools + 4 Resources + 3 Prompts** |
 | [**Active Directory MCP**](https://github.com/nks1097/microsoft-active-directory-mcp) | Gestão de identidades AD DS, OUs, GPOs, DNS integrado, auditoria e cofre de credenciais Windows DPAPI. | **100 Ferramentas** |
